@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Signup - ELIX Band</title>
+  <style>
+    body { font-family: Arial; background: #121212; color: #fff; }
+    .container { width: 300px; margin: 100px auto; padding: 20px; background: #1e1e1e; border-radius: 10px; }
+    input { width: 100%; padding: 10px; margin: 10px 0; border: none; border-radius: 5px; }
+    button { width: 100%; padding: 10px; background: #ff6600; color: white; border: none; border-radius: 5px; cursor: pointer; }
+    button:hover { background: #e65c00; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Sign Up</h2>
+    <form id="signupForm" action="signup.php" method="POST" onsubmit="return validateSignup()">
+      <input type="text" name="username" id="username" placeholder="Username" required>
+      <input type="email" name="email" id="email" placeholder="Email" required>
+      <input type="password" name="password" id="password" placeholder="Password" required>
+      <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+      <button type="submit">Signup</button>
+    </form>
+    <p>Already have an account? <a href="login.html" style="color: #ff6600;">Login here</a></p>
+  </div>
+
+  <script>
+    function validateSignup() {
+      const password = document.getElementById("password").value;
+      const confirmPassword = document.getElementById("confirmPassword").value;
+      if (password !== confirmPassword) {
+        alert("Passwords do not match!");
+        return false;
+      }
+      return true;
+    }
+  </script>
+</body>
+</html>
