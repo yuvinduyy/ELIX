@@ -54,4 +54,15 @@ document.addEventListener("DOMContentLoaded", () => {
   } else {
     console.error("Element or members not found.");
   }
+
+  // Mobile menu toggle
+  const menuToggle = document.querySelector(".menu-toggle");
+  const navLinksMobile = document.querySelector(".nav-links");
+
+  if (menuToggle && navLinksMobile) {
+    menuToggle.addEventListener("click", () => {
+      menuToggle.classList.toggle("open");
+      navLinksMobile.classList.toggle("active");
+    });
+  }
 });
