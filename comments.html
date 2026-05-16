@@ -1,90 +1,95 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ELIX - Comments</title>
-    <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
-  </head>
-  <body background="Images/NIM03705.jpg">
-    <header>
-      <h1>Reviews</h1>
-      <img src="Images/logo.png" width="200" height="125" />
-      <div class="menu-container">
-        <!-- Logo -->
 
-        <!-- Navigation Links -->
-        <ul class="nav-links">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ELIX - Comments</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+
+<body background="Images/NIM03705.jpg">
+  <header>
+    <h1>Reviews</h1>
+    <img src="Images/logo.png" width="200" height="125" />
+    <div class="menu-container">
+      <!-- Logo -->
+
+      <!-- Navigation Links -->
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="comments.html">Reviews</a></li>
+        <li><a href="chords.html">Chords</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+
+      <!-- Toggle Button for Mobile -->
+      <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <h2>Leave a Review</h2>
+    <form action="process_comment.php" method="post">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required />
+      <label for="comment">Comment:</label>
+      <textarea id="comment" name="comment" required></textarea><br />
+      <button type="submit">Submit</button>
+    </form>
+    <section class="comment">
+      <h3>Previous Comments</h3>
+      <div id="comments-section"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-about">
+        <h3>About Us</h3>
+        <p>
+          We are committed to delivering the best content and services to our
+          users. Follow us for updates and more.
+        </p>
+      </div>
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About Us</a></li>
+          <li><a href="about.html">About</a></li>
           <li><a href="comments.html">Reviews</a></li>
-          <li><a href="chords.html">Chords</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="login.html">Login</a></li>
+          <li><a href="about.html">Contact</a></li>
         </ul>
-
-        <!-- Toggle Button for Mobile -->
-        <div class="menu-toggle">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
       </div>
-    </header>
-
-    <main>
-      <h2>Leave a Review</h2>
-      <form action="process_comment.php" method="post">
-        <label for="name">Name:</label>
-        <input type="text" id="name" name="name" required />
-        <label for="comment">Comment:</label>
-        <textarea id="comment" name="comment" required></textarea><br />
-        <button type="submit">Submit</button>
-      </form>
-      <section class="comment">
-        <h3>Previous Comments</h3>
-        <div id="comments-section"></div>
-      </section>
-    </main>
-
-    <footer>
-      <div class="footer-container">
-        <div class="footer-about">
-          <h3>About Us</h3>
-          <p>
-            We are committed to delivering the best content and services to our
-            users. Follow us for updates and more.
-          </p>
-        </div>
-        <div class="footer-links">
-          <h3>Quick Links</h3>
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="comments.html">Reviews</a></li>
-            <li><a href="about.html">Contact</a></li>
-          </ul>
-        </div>
-        <div class="footer-contact">
-          <h3>Contact Us</h3>
-          <p>Email: <a href="mailto:elixband@gmail.com">elixband@gmail.com</a></p>
-          <p>Phone: <a href="tel:+94704416007">+94 70 441 6007</a></p>
-          <p>Address: <a href="https://www.google.com/maps/place/6°53'49.8%22N+79°52'24.0%22E/@6.8971554,79.872178,18z/data=!3m1!4b1!4m4!3m3!8m2!3d6.897153!4d79.873323?entry=ttu&g_ep=EgoyMDI1MDUyMS4wIKXMDSoASAFQAw%3D%3D" target="_blank">425/3,Thimbirigasyaya road, Colombo 05</a></p>
-        </div>
-        <div class="footer-social">
-          <h3>Follow Us</h3>
-          <a href="https://www.facebook.com/elixmusicsl/" target="_blank">Facebook</a> |
-          <a href="https://www.tiktok.com/@elix.entertainments" target="_blank">TikTok</a> |
-          <a href="https://www.instagram.com/elix_entertainments/" target="_blank">Instagram</a> |
-          <a href="https://linkedin.com" target="_blank">LinkedIn</a>
-        </div>
+      <div class="footer-contact">
+        <h3>Contact Us</h3>
+        <p>Email: <a href="mailto:elixband@gmail.com">elixband@gmail.com</a></p>
+        <p>Phone: <a href="tel:+94704416007">+94 70 441 6007</a></p>
+        <p>Address: <a
+            href="https://www.google.com/maps/place/6°53'49.8%22N+79°52'24.0%22E/@6.8971554,79.872178,18z/data=!3m1!4b1!4m4!3m3!8m2!3d6.897153!4d79.873323?entry=ttu&g_ep=EgoyMDI1MDUyMS4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank">425/3,Thimbirigasyaya road, Colombo 05</a></p>
       </div>
-      <div class="footer-bottom">
-        <p>&copy; 2025 ELIX. All rights reserved.</p>
+      <div class="footer-social">
+        <h3>Follow Us</h3>
+        <a href="https://www.facebook.com/elixmusicsl/" target="_blank">Facebook</a> |
+        <a href="https://www.tiktok.com/@elix.entertainments" target="_blank">TikTok</a> |
+        <a href="https://www.instagram.com/elix_entertainments/" target="_blank">Instagram</a> |
+        <a href="https://linkedin.com" target="_blank">LinkedIn</a>
       </div>
-    </footer>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 ELIX. All rights reserved.</p>
+    </div>
+  </footer>
 
-    <script src="loadComments.js"></script>
-  </body>
+  <script src="loadComments.js"></script>
+</body>
+
 </html>
